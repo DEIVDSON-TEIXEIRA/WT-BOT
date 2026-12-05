@@ -1,0 +1,22 @@
+{
+  "canais": {
+    "painelEsquadrao": "1387907198935629958",
+    "painelAtividade": "1387907432730198128",
+    "painelHierarquia": "1387906829895602187",
+    "logInatividade": "1393263760596144210",
+    "logVinculo": "1393263760596144210"
+  },
+
+  "mensagens": {
+    "painelEsquadrao": "1387986210701705406",
+    "painelAtividade": "1387907459917680660",
+    "painelHierarquia": "1393801148024229928"
+  },
+
+  "cargos": {
+    "membro": "1178783261741297817",
+    "convidado": "1081460134649266206",
+    "recruta": "1543429414635835492",
+    "visitante": "1543429227217420439"
+  }
+}

@@ -1,0 +1,11 @@
+# Segredos
+.env
+
+# Dependências
+node_modules/
+
+# Dados do clã em uso (membros, vínculos, saves)
+data/
+
+# Logs
+*.log
